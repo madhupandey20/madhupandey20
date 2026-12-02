@@ -1,4 +1,4 @@
-Hey there! 👋 I'm Madhu Pandey
+👋 I'm Madhu Pandey
 
 👨‍💻 Aspiring Software Developer | 🐍 Python Developer | 🎓 CSE Student
 
@@ -80,16 +80,6 @@ Artificial Intelligence Intern – Techvedu
 
 B.Tech – Computer Science and Engineering
 Vemu Institute of Technology | 2024–Present
-
----
-
-🌟 Soft Skills
-
-- Problem Solving
-- Teamwork
-- Communication
-- Time Management
-- Adaptability
 
 ---
 
